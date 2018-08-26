@@ -30,6 +30,6 @@ Below is the list of functionalities that would cover few general use cases of t
 4. Order : 
    1. Order history feature:
 
-All these above scenarios are created as respective feature files in src/test/resources/features folder
+All these above scenarios are created as cucumber feature files in src/test/resources/features folder
 
 
