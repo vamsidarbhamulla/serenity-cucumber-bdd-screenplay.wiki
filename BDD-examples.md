@@ -1,9 +1,13 @@
 The web app is a demo e-commerce website that sells different items like
-* Clothes: For men and women 
-* Accessories: including stationary and Home accessories.
+* Clothes: 
+  * Men 
+  * Women 
+* Accessories:
+  * Stationary 
+  * Home accessories.
 * Arts
 
-Below are the list of functionalities that would cover few general use cases of the website.
+Below is the list of functionalities that would cover few general use cases of the website.
 
 1. User Account : 
    1. Create Account feature: 
@@ -15,8 +19,8 @@ Below are the list of functionalities that would cover few general use cases of 
 
 2. Search :
    1. Search feature: A user should be able to search
-      * Search an item through navigation menu 
-      * Keyword Search through search bar
+      * Search an item through the navigation menu 
+      * Keyword Search through the search bar
 
 3. Cart :
    1. Add items to cart feature:
