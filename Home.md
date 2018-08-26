@@ -9,12 +9,12 @@ https://hub.docker.com/r/bitnami/prestashop/
 * Serenity BDD 1.9.35 for browser automation
 * Cucumber-JVM for behaviour-driven testing
 * Maven for dependency management and build execution
-* Webdrivers for:  IE11, Chrome, Firefox
+* Web drivers for IE11, Chrome, Firefox
 
 **Prerequisites**
 * JDK 1.8 or higher
-* Eclipse IDE / VSCode / IntelliJ
-* Git 
+* IntelliJ / Eclipse IDE / VSCode 
+* Git Client / Git Hub Desktop
 * Maven 3.3+
 * Docker Engine 18.02.0+
 * Docker-Compose 3.6+
