@@ -17,7 +17,7 @@ https://hub.docker.com/r/bitnami/prestashop/
 * Git Client / Git Hub Desktop
 * Maven 3.3+
 * Docker Engine 18.02.0+
-* Docker-Compose 3.6+
+* Docker-Compose file format 3.6
 * Command line
 
 
