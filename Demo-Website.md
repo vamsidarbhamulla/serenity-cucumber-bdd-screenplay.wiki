@@ -1,5 +1,5 @@
 ## Demo Website
-A demo website has been hosted and you can access it from [serenitybddpractice.com](http://serenitybddprctice.com)
+A demo website has been hosted and you can access it from [serenitybddpractice.com](http://serenitybddpractice.com)
 
 ## Build the webapp using docker
 You can also the build the same webapp using docker.Open a command window and run:
