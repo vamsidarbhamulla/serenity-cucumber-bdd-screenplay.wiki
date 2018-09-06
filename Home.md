@@ -15,9 +15,9 @@ https://hub.docker.com/r/bitnami/prestashop/
 * JDK 1.8 or higher
 * IntelliJ / Eclipse IDE / VSCode 
 * Git Client / Git Hub Desktop
-* Maven 3.3+
+* Maven 3.3+ / Gradle 4.9+
 * Docker Engine 18.02.0+
-* Docker-Compose file format 3.6
+* Docker-Compose file format 3.6+
 * Command line
 
 
